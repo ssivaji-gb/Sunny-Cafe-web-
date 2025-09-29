@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+  padding: 20px;
+  text-decoration: none;
+   margin-bottom:5px ;
+}
+
+a:hover{
+  background-color: aliceblue;
+  color: #000;
+  border-radius: 5px;
+ 
+
+} 
+
+header {
+  display: flex;
+  justify-content: center;
+}
+
+.sub-header {
+  text-align: center;
+}
+h2 {
+  color: whitesmoke;
+  text-shadow: 1px 2px 3px rgb(7, 5, 5);
+}
+h6 {
+  color: rgb(148, 102, 102);
+}
+
+#menu {
+  display: flex;
+  justify-content: space-around;
+  margin: 0px 50px;
+}
+
+.if {
+  width: 100px;
+  height: 140px;
+}
+
+img {
+  border-radius: 7px;
+  box-sizing: content-box;
+  width: 100px;
+  height: 140px;
+}
+.img-bg {
+  display: inline-block;
+  background-color: rgb(236, 243, 242);
+  padding: 20px 30px;
+  height: 200px;
+  width: 100px;
+  border-radius: 10px;
+
+  box-decoration-break: slice;
+  box-shadow: 10px 10px 10px gray;
+}
+
+.table {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 158px;
+}
+table {
+  border-collapse: collapse;
+  text-align: center;
+  width: 700px;
+}
+th {
+  background-color: rgb(182, 87, 87);
+  color: white;
+}
+
+.fm {
+  margin: 100px;
+}
+fieldset {
+  width: 300px;
+  text-justify: auto;
+  text-align: justify;
+  text-align: left;
+  padding: 20px;
+  line-height: 1.7;
+  background-color: blanchedalmond;
+  font-family: sans-serif;
+}
+
+section {
+  margin: 100px;
+}
+.hv {
+  color: black;
+}
+footer {
+  background-color: darkgray;
+  height: 50px;
+  padding: 25px;
+}
